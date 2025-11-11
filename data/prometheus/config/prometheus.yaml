@@ -7,7 +7,7 @@ scrape_configs:
     metrics_path: '/actuator/prometheus'
     static_configs:
       - targets:
-          - 'host.docker.internal:8080'
+          - 'host.docker.internal:8085'
         labels:
           application: 'My Spring Boot Application'
-          instance: 'localhost:8080'
+          instance: 'localhost:8085'
